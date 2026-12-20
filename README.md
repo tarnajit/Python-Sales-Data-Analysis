@@ -30,6 +30,8 @@ An end-to-end sales data analysis project covering data cleaning, statistical an
 
 [View Portfolio PDF](Python_Data_Analysis_Visualisation_Automation.pdf)
 
+[View Python dashboard, source code and data in browser](https://tarnajit.github.io/Python-Sales-Data-Analysis/)
+
 Includes the relationship diagram, coding examples, methodology and findings.
 
 ## Run the Project
